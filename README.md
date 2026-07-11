@@ -20,4 +20,4 @@ I build security tools that actually work end-to-end - scanners that scan, detec
 
 ## Also here
 
-Distributed systems (gRPC/RMI auction platform), applied cryptography, network protocol implementations (P4 NAT/PAT, multithreaded traceroute, web proxy), and a handful of algorithms and database projects - full list below.
+Distributed systems (gRPC/RMI auction platform), applied cryptography, network protocol implementations (P4 NAT/PAT, multithreaded traceroute, web proxy), and a handful of algorithms and database projects.
