@@ -16,8 +16,10 @@ I build security tools that actually work end-to-end - scanners that scan, detec
 
 **[cybersecurity-data-analysis](https://github.com/eniat/cybersecurity-data-analysis)** - CVE risk analysis across UK sectors using CVSS/EPSS scoring, clustering, and co-occurrence analysis.
 
-**[secure-ai](https://github.com/eniat/secure-ai)** - offense against both generations of ML: poisoning and evasion attacks on a CNN, prompt injection against an LLM.
+**[recon-mapper](https://github.com/eniat/recon-mapper)** - maps external attack surface: certificate-transparency subdomains, Nmap service scanning, NVD CVE correlation, and an interactive risk-scored graph.
 
 ## Also here
 
-Distributed systems (gRPC/RMI auction platform), applied cryptography, network protocol implementations (P4 NAT/PAT, multithreaded traceroute, web proxy), and a handful of algorithms and database projects.
+**[secure-ai](https://github.com/eniat/secure-ai)** - offense against both generations of ML: poisoning and evasion attacks on a CNN, prompt injection against an LLM.
+
+Plus distributed systems (gRPC/RMI auction platform), applied cryptography, network protocol implementations (P4 NAT/PAT, multithreaded traceroute, web proxy), and a handful of algorithms and database projects.
