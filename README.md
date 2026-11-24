@@ -2,7 +2,7 @@
 
 *“The only truly secure system is one that is powered off, cast in a block of concrete and sealed in a lead-lined room with armed guards - and even then I have my doubts.”* - Gene Spafford
 
-I build security tools that actually work end-to-end - scanners that scan, detection systems that detect, attacks that actually break things.
+I build security tools that work end-to-end - scanners that scan, detection systems that detect, attacks that break things.
 
 ## Pinned
 
