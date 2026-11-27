@@ -10,16 +10,12 @@ I build security tools that work end-to-end - scanners that scan, detection syst
 
 **[attack-detection-and-response](https://github.com/eniat/attack-detection-and-response)** - a SOC platform that catches password spray, impossible travel, and MFA fatigue, then maps the response to MITRE ATT&CK.
 
-**[ics-attack-detection](https://github.com/eniat/ics-attack-detection)** - simulated a nuclear power plant's control system, launched stealthy false data injection attacks against it, then built and compared three detection methods to catch them.
-
-**[secure-distributed-system](https://github.com/eniat/secure-distributed-system)** - a cryptographic voting system (ECDSA, RSA-OAEP, Shamir's Secret Sharing) with a full threat model and attack case study.
-
-**[cybersecurity-data-analysis](https://github.com/eniat/cybersecurity-data-analysis)** - CVE risk analysis across UK sectors using CVSS/EPSS scoring, clustering, and co-occurrence analysis.
-
 **[recon-mapper](https://github.com/eniat/recon-mapper)** - maps external attack surface: certificate-transparency subdomains, Nmap service scanning, NVD CVE correlation, and an interactive risk-scored graph.
+
+**[apiary](https://github.com/eniat/apiary)** - self-scaling honeypot infrastructure: Docker honeypots that spin up on demand, with network virtualisation steering attacker traffic into them and monitoring that captures what attackers do once inside.
+
+**[probe-goblin](https://github.com/eniat/probe-goblin)** - automated first-pass web app checks for pentesters: security headers, cookies, TLS, CORS, clickjacking, exposed files, and outdated JS libraries matched to CVEs.
 
 ## Also here
 
-**[secure-ai](https://github.com/eniat/secure-ai)** - offense against both generations of ML: poisoning and evasion attacks on a CNN, prompt injection against an LLM.
-
-Plus distributed systems (gRPC/RMI auction platform), applied cryptography, network protocol implementations (P4 NAT/PAT, multithreaded traceroute, web proxy), and a handful of algorithms and database projects.
+Attack detection for industrial control systems, attacks on machine learning models (poisoning, evasion, prompt injection), a cryptographic voting system with a full threat model, and CVE risk analysis across UK sectors using CVSS and EPSS.
